@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <svg width="240" height="70" viewBox="0 0 240 70" xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Instagram -->
+        <defs>
+            <linearGradient id="instaGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F58529"/>
+                <stop offset="30%" stop-color="#DD2A7B"/>
+                <stop offset="60%" stop-color="#8134AF"/>
+                <stop offset="100%" stop-color="#515BD4"/>
+            </linearGradient>
+        </defs>
+
+        <rect x="5" y="10" width="60" height="60" rx="14" fill="url(#instaGradient)"/>
+        <circle cx="35" cy="40" r="14" fill="white"/>
+        <circle cx="50" cy="25" r="4" fill="white"/>
+
+        <!-- LinkedIn -->
+        <rect x="90" y="10" width="60" height="60" rx="12" fill="#0A66C2"/>
+        <circle cx="110" cy="30" r="5" fill="white"/>
+        <rect x="107" y="35" width="6" height="20" fill="white"/>
+        <path d="M125 35c-5 0-9 3-9 9v11h6V44c0-2 1-4 4-4s4 2 4 4v11h6V44c0-6-4-9-11-9z"
+            fill="white"/>
+
+        <!-- X / Twitter -->
+        <rect x="175" y="10" width="60" height="60" rx="14" fill="black"/>
+        <path d="M194 25l14 20-8 10h7l4-5 5 5h8l-14-20 7-10h-7l-3 4-4-4z"
+            fill="white"/>
+    </svg>
+
+</selector>

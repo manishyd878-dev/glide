@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back8"
+    android:gravity="top"
+    android:orientation="vertical"
+    android:padding="30dp">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="              GDG\nGDG IIIT Lucknow App"
+        android:textColor="@color/white"
+        android:textSize="90px"
+        android:textStyle="italic"
+
+        ></TextView>
+
+
+
+    <LinearLayout
+
+        android:layout_width="300dp"
+        android:layout_height="550dp"
+        android:orientation="vertical"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="150dp"
+        android:background="@drawable/rounded"
+        android:padding="20dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+           android:layout_marginBottom="10dp"
+            android:layout_marginLeft="35dp"
+            android:text="Create Account!\nGet Starteed With Us"
+            android:textColor="@color/white"
+            android:textStyle="italic"
+            android:textSize="20dp">
+        </TextView>
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:drawableStart="@drawable/rounded_account_circle_24"
+        android:hint="Full Name"
+        android:padding="12dp"
+        android:background="@drawable/rounded"
+        android:textColor="#777"
+        android:textColorHint="@color/white"
+        ></EditText>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:drawableStart="@drawable/outline_app_registration_24"
+            android:hint="Password"
+            android:padding="12dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/rounded"
+            android:textColor="#F8F5F5"
+            android:textColorHint="@color/white"
+       ></EditText>
+
+        <EditText
+            android:id="@+id/etconfirm"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:drawableStart="@drawable/outline_app_registration_24"
+            android:hint="Confirm Password"
+            android:padding="12dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/rounded"
+            android:textColor="#F8F5F5"
+            android:textColorHint="@color/white"
+            ></EditText>
+        <Button
+            android:id="@+id/update"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+           android:text="Update Profile"
+            android:textColor="@color/black"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/red"
+            ></Button>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="------or------"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:layout_marginLeft="70dp"
+            ></TextView>
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/insta"
+            android:layout_marginBottom="10dp"/>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+
+            android:textColor="@color/white"
+            android:text="Alredy have an account"
+            android:layout_marginRight="10dp"
+            ></TextView>
+
+        <Button
+            android:id="@+id/signup"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:text="Sign Up"
+            android:textSize="10dp"
+
+            android:textColor="@color/white"
+            android:backgroundTint="@color/red"
+            ></Button>
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

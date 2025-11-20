@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back8"
+    android:gravity="top|center"
+    android:orientation="vertical"
+    >
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+         android:text="GDG"
+        android:textSize="50dp"
+        android:textStyle="italic"
+        android:gravity="center"
+
+        android:textColor="@color/white"
+        android:layout_marginBottom="10dp"></TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IIIT Lucknow App"
+        android:layout_marginTop="60dp"
+        android:textSize="30dp"
+        android:gravity="center"
+        android:textStyle="italic"
+        android:textColor="@color/white"></TextView>
+
+    <LinearLayout
+
+        android:layout_width="300dp"
+        android:layout_height="550dp"
+        android:layout_marginTop="120dp"
+
+        android:background="@drawable/rounded"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="35dp"
+            android:layout_marginBottom="10dp"
+            android:text="Welcome Back!\nSign in to continue"
+            android:textColor="@color/white"
+            android:textSize="20dp"
+            android:textStyle="italic"></TextView>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/rounded"
+            android:drawableStart="@drawable/baseline_attach_email_24"
+            android:hint="  Email"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"></EditText>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/rounded"
+            android:drawableStart="@drawable/outline_app_registration_24"
+            android:hint="Password"
+            android:textColorHint="@color/white"></EditText>
+
+        <CheckBox
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="Remeber me "
+            android:textColorHint="@color/white"
+            android:layout_marginLeft="-80dp"
+            android:checked="true"
+
+            ></CheckBox>
+        <Button
+            android:id="@+id/update"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:text="Update Profile"
+            android:textColor="@color/black"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/red"
+            ></Button>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+
+                android:textColor="@color/white"
+                android:text="Do Not Have An Account"
+                android:layout_marginRight="10dp"
+                ></TextView>
+
+            <Button
+                android:id="@+id/signup"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:text="Sign In"
+                android:textSize="10dp"
+
+                android:textColor="@color/white"
+                android:backgroundTint="@color/red"
+                ></Button>
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>
